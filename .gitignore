@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+backend/app/.env
+
+# Logs
+*.log
+
+# Uploaded files (don't push user uploads to git)
+backend/app/static/uploads/
+
+# OS files
+.DS_Store
+
+backend/app/auth/jwt_handler.py
+
+*.tar
+cartopack-backend-api.tar
+static/uploads/
+static/forms/
+static/invoices/
+*.tar
+cartopack-backend-api.tar
+docker-compose.yml
+backend/dockerfile
+pgdata
+app/.env
+.env
